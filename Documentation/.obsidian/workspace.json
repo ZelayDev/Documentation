@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "a5bf71315610ced1",
+        "id": "c57338fb0238ce51",
         "type": "tabs",
         "children": [
           {
-            "id": "4027f774b44f10af",
+            "id": "22742a5f20b0794f",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "ADF/00_Overview/01_Overview.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Новая вкладка"
+              "title": "01_Overview"
             }
           }
         ]
@@ -95,6 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Zion/ADF/01_Format/Global/00_FileStructure.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -113,6 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "Zion/ADF/01_Format/Global/00_FileStructure.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -155,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Добро пожаловать.md",
+                "file": "Zion/ADF/01_Format/Global/00_FileStructure.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -184,7 +190,41 @@
   },
   "active": "0d8b901666ff79f0",
   "lastOpenFiles": [
-    "Без названия",
-    "Добро пожаловать.md"
+    "Zion/ADF/00_Overview/02_Glossary.md",
+    "ADF/00_Overview/01_Overview.md",
+    "Types/Collections/Arenas/Core/Arena.md",
+    "Types/Collections/Arenas/Core",
+    "Types/Collections/Arenas/Collections",
+    "Types/Collections.md",
+    "Types",
+    "ADF/00_Overview/00_ADF.md",
+    "Format/02-Conventions.md",
+    "Format",
+    "Zion/Types/Без названия.md",
+    "ADF/05_Exceptions",
+    "ADF/04_Attributes",
+    "Types/Delegates",
+    "Types/Colors",
+    "Types/Collections/Dimensional",
+    "Types/Collections/Linear",
+    "ADF/01_Format/01_Parts/01_Page.md",
+    "ADF/01_Format/00_Global/00_FileStructure.md",
+    "Zion/Без названия.md",
+    "ADF/01_Format/01_Parts/00_Header.md",
+    "ADF/01_Format/01_Parts/02_Registries.md",
+    "ADF/01_Format/01_Parts/03_Data.md",
+    "ADF/03_Writing/00_Types/04_Sequences.md",
+    "ADF/03_Writing/01_Strategies/02_Layered.md",
+    "ADF/03_Writing/01_Strategies/00_Manual.md",
+    "ADF/03_Writing/01_Strategies/01_Auto.md",
+    "ADF/03_Writing/00_Types/03_Classes.md",
+    "Zion/ADF/03_Writing/Без названия.md",
+    "ADF/03_Writing/00_Types/02_Structures.md",
+    "ADF/03_Writing/00_Types/01_Enums.md",
+    "ADF/03_Writing/00_Types/00_Primitives.md",
+    "ADF/02_Mechanics/00_Checksums.md",
+    "ADF/02_Mechanics/01_Compressions.md",
+    "ADF/01_Format/00_Global/01_Conventions.md",
+    "Без названия.md"
   ]
 }
